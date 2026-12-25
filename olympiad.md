@@ -19,7 +19,7 @@ Our problems, results and teaching material can be found on our [archive](https:
 
 As volunteers, we create, supervise and correct exams, write teaching material,
 organise and implement training camps, and lead the best students to international competitions every year.
-One of my main contributions is the creation of [original problems](/portfolio.html).
+One of my main contributions is the creation of original problems.
 I have also authored some problems for international competitions, including MEMO, OFM, and IMO.
 
 ### Roles at International Olympiads

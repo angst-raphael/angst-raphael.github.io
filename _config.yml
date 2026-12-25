@@ -55,12 +55,3 @@ exclude:
 #   - vendor/cache/
 #   - vendor/gems/
 #   - vendor/ruby/
-
-collections:
-  # - nt-defs
-  # - nt-thms
-  # - anal-defs
-  # - anal-thms
-  - portfolio
-  # - sections
-
