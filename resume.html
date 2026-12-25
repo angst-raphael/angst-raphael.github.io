@@ -4,6 +4,10 @@ title: Resume
 number: 0.0
 ---
 
+{% unless site.data.resume %}
+<p>Resume will follow.</p>
+{% endunless %}
+
 {% for section in site.data.resume %}
 <h3>{{ section.title }}</h3>
 <div class="tab-content">

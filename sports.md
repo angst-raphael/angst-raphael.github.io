@@ -10,11 +10,6 @@ At the beginning of my undergrad I discovered the sport of Ultimate, a dynamic t
 and allows for play with mixed-gendered teams. Over the years I have participated in many [competitions](/tournaments.html),
 for a number of different clubs and teams.
 
-<figure>
-    <img src="assets/images/throw.jpg">
-    <figcaption>Figure 1: Throwing in Hat</figcaption>
-</figure>
-
 - Since 2026: Coach at *Services des Sports UNIL/EPFL*
 - Since 2025: Regional Team *Jurassic Pack*
     - EUCS Tours and Windmill 2026 (Captaincy)
@@ -72,5 +67,5 @@ I enjoy both long and short distance running.
 
 I play casual chess online, mostly with short time controls, around the **2000 ELO** level.
 
-In high school I dabbled in speed cubing, with my [official](https://www.worldcubeassociation.org/persons/2015IMBA01)
+In high school I dabbled in speed cubing, with my official
 personal best at **29.22 Seconds** for the 3x3 cube, from Swiss Nationals 2015.

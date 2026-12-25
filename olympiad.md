@@ -22,11 +22,6 @@ organise and implement training camps, and lead the best students to internation
 One of my main contributions is the creation of [original problems](/portfolio.html).
 I have also authored some problems for international competitions, including MEMO, OFM, and IMO.
 
-<figure>
-    <img src="assets/images/memo.jpg">
-    <figcaption>Figure 1: Leading the Swiss Team to glory at MEMO 2024</figcaption>
-</figure>
-
 ### Roles at International Olympiads
 I've been involved at many international mathematics competitions and plan to attend many more.
 - **Problem Selection Committee and Coordinator** at MEMO 2026 in Slovenia
@@ -69,19 +64,13 @@ To date, I am one of only two people holding three gold medals from the Swiss Ma
 
 A detailed breakdown of my performance at IMO can be found on
 [imo-official](https://www.imo-official.org/participant_r.aspx?id=27554),
-and my national achievements are found on 
-[imosuisse.github.io](https://imosuisse.github.io/participants/valentin-imbach) and in the 
+and my national achievements are found in the
 [Hall of Fame](https://imosuisse.github.io/hall-of-fame).
 
 In 2017 already, my team and I were awarded for **Best Swiss Team Achievement** for our performance at IMO.
 In both 2018 and 2019, I was given the award for **Best Swiss Interdisciplinary Achievement** by the association
 Swiss Science Olympiads. 
 
-
-<figure>
-    <img src="assets/images/bronze.jpg">
-    <figcaption>Figure 1: Almost Gold</figcaption>
-</figure>
 
 I also participated in some other science Olympiads, including
 the [International Olympiad in Informatics](https://ioinformatics.org/) (IOI).
