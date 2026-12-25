@@ -18,15 +18,6 @@ I received my bachelor's (**BA**) and master's (**MMath**) degrees in 2023 after
 the full [Mathematical Tripos](https://en.wikipedia.org/wiki/Mathematical_Tripos) at Trinity College
 of the University of Cambridge. Enjoying a wide range of [courses](/courses.html) on pure mathematics,
 I soon discovered my passion for its foundations, in particular logic and computation theory.
-I wrote my final master's project (Part III Essay) entitled
-[Transfinite Context-Free Generative Grammars](/downloads/essay.pdf) on extensions of classical
-formal language results to words of transfinite length under
-[Benedikt Löwe](https://www.math.uni-hamburg.de/home/loewe/).
-
-<figure>
-    <img src="assets/images/hat.jpg">
-    <figcaption>Figure 1: Graduating in Hat</figcaption>
-</figure>
 
 In spring 2026, I was conferred an honorary Master's of Arts (**MA**) degree,
 as is custom after undergraduate studies at the University of Cambridge.
